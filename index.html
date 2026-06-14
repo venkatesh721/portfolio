@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chittiboyina Venkatesh | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="falling-boxes-container" id="falling-boxes-canvas"></div>
+
+    <div class="ambient-grid"></div>
+    <div class="glow-blob top-left"></div>
+    <div class="glow-blob bottom-right"></div>
+
+    <header class="navbar-header entry-animate-down">
+        <div class="navbar-container">
+            <a href="#hero" class="brand-logo">
+                &lt;venkatesh <span>/</span>&gt;
+            </a>
+            
+            <nav class="desktop-nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle Theme Mode">
+                    <span class="theme-toggle-icon">🌙</span>
+                </button>
+                <button id="mobile-toggle-btn" class="mobile-menu-btn" aria-label="Toggle Menu Layout">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-nav-menu" class="mobile-navigation-drawer">
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#skills" class="mobile-nav-link">Skills</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#education" class="mobile-nav-link">Education</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </header>
+
+    <main class="main-layout-wrapper">
+        
+        <section id="hero" class="hero-section">
+            <div class="hero-content-left">
+                <div class="availability-badge entry-animate-left" style="animation-delay: 200ms;">
+                    <span class="pulse-indicator"></span> Open to Associate / Trainee Developer roles
+                </div>
+                
+                <h1 class="hero-main-title entry-animate-left" style="animation-delay: 400ms;">
+                    Hi, I'm <span class="gradient-text">Venkatesh</span>.<br>I build with Python & the web.
+                </h1>
+                
+                <p class="hero-description entry-animate-left" style="animation-delay: 600ms;">
+                    Final-year CSE student turning ideas into shipped products — Django REST APIs, React interfaces, and machine-learning pipelines that solve real problems.
+                </p>
+
+                <div class="hero-action-buttons entry-animate-left" style="animation-delay: 800ms;">
+                    <a href="#projects" class="btn btn-primary">View projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in touch</a>
+                </div>
+            </div>
+
+            <div class="hero-syntax-right reveal">
+                <div class="syntax-window-header">
+                    <span class="window-dot red"></span>
+                    <span class="window-dot yellow"></span>
+                    <span class="window-dot green"></span>
+                </div>
+                <div class="syntax-code-body">
+                    <pre><code><span class="keyword">const</span> <span class="variable">dev</span> = {
+  name: <span class="string">"Venkatesh"</span>,
+  role: <span class="string">"Python / Full-Stack"</span>,
+  stack: [<span class="string">"Django"</span>, <span class="string">"React"</span>, <span class="string">"MySQL"</span>],
+  cgpa: <span class="number">8.19</span>,
+  status: <span class="string">"shipping"</span>
+};</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section reveal">
+            <h2 class="section-heading"><span class="section-number">01</span> About</h2>
+            <div class="section-content-block">
+                <p class="paragraph-leading">
+                    I'm a final-year B.Tech CSE student at Narasaraopet Institute of Technology with a working CGPA of <strong>8.19/10</strong>. I enjoy the full loop — from designing a clean REST API in Django, to wiring up a React UI, to training a model that actually moves a metric. I care about readable code, fast feedback loops, and shipping things people use.
+                </p>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section reveal">
+            <h2 class="section-heading"><span class="section-number">02</span> Skills</h2>
+            
+            <div class="skills-grid-container">
+                <div class="skill-category-card">
+                    <h3 class="category-card-title">Languages</h3>
+                    <div class="capsules-flex-container">
+                        <span class="pill-tag">Python</span>
+                        <span class="pill-tag">JavaScript</span>
+                        <span class="pill-tag">HTML5</span>
+                        <span class="pill-tag">CSS3</span>
+                        <span class="pill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <h3 class="category-card-title">Frameworks & Libraries</h3>
+                    <div class="capsules-flex-container">
+                        <span class="pill-tag">Django</span>
+                        <span class="pill-tag">Django REST</span>
+                        <span class="pill-tag">Flask</span>
+                        <span class="pill-tag">React.js</span>
+                        <span class="pill-tag">Pandas</span>
+                        <span class="pill-tag">Scikit-learn</span>
+                        <span class="pill-tag">NumPy</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <h3 class="category-card-title">Databases</h3>
+                    <div class="capsules-flex-container">
+                        <span class="pill-tag">MySQL</span>
+                        <span class="pill-tag">SQLite</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card">
+                    <h3 class="category-card-title">Tools</h3>
+                    <div class="capsules-flex-container">
+                        <span class="pill-tag">Git</span>
+                        <span class="pill-tag">GitHub</span>
+                        <span class="pill-tag">Docker</span>
+                        <span class="pill-tag">REST API</span>
+                        <span class="pill-tag">Postman</span>
+                        <span class="pill-tag">Linux</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section reveal">
+            <h2 class="section-heading"><span class="section-number">03</span> Projects</h2>
+            
+            <div class="projects-vertical-stack">
+                <div class="project-showcase-card">
+                    <div class="project-card-header">
+                        <div class="project-title-meta">
+                            <h3 class="project-name-heading">Student Performance Prediction System</h3>
+                            <div class="project-tech-inline-row">
+                                <span>Python</span> &middot; <span>Pandas</span> &middot; <span>Scikit-learn</span> &middot; <span>Flask</span>
+                            </div>
+                        </div>
+                        <span class="project-classification-badge">ML &middot; API</span>
+                    </div>
+                    <div class="project-card-body-details">
+                        <ul class="project-bullet-performance-list">
+                            <li>End-to-end ML pipeline on a 2,000+ record dataset to predict academic outcomes.</li>
+                            <li>SMOTE + feature engineering lifted minority-class recall by 18%.</li>
+                            <li>Random Forest & SVM benchmarked — 91% F1 on held-out test set.</li>
+                            <li>Deployed as a Flask REST API for real-time predictions via HTTP POST.</li>
+                            <li>Identified at-risk students with 89% precision for targeted interventions.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="education-section reveal">
+            <h2 class="section-heading"><span class="section-number">04</span> Education & Achievements</h2>
+            
+            <div class="dual-column-grid">
+                <div class="education-block-card">
+                    <h3 class="column-block-title">EDUCATION</h3>
+                    
+                    <div class="timeline-entry-item">
+                        <h4 class="institution-major-title">B.Tech, Computer Science</h4>
+                        <p class="institution-subtitle-name">Narasaraopet Institute of Technology</p>
+                        <div class="timeline-duration-meta-row">2022 — 2026 &nbsp;&middot;&nbsp; CGPA 8.19/10</div>
+                    </div>
+
+                    <div class="timeline-entry-item">
+                        <h4 class="institution-major-title">MPC (12th)</h4>
+                        <p class="institution-subtitle-name">Andhra Christian College</p>
+                        <div class="timeline-duration-meta-row">2020 — 2022</div>
+                    </div>
+
+                    <div class="timeline-entry-item">
+                        <h4 class="institution-major-title">SSC</h4>
+                        <p class="institution-subtitle-name">Z.P. High School</p>
+                        <div class="timeline-duration-meta-row">2020 &nbsp;&middot;&nbsp; CGPA 9.2/10</div>
+                    </div>
+                </div>
+
+                <div class="education-block-card">
+                    <h3 class="column-block-title">CERTIFICATIONS</h3>
+                    <ul class="certifications-bullet-list">
+                        <li>HackerRank Python — 4★, 100+ challenges solved</li>
+                        <li>NPTEL Cloud Computing — IIT</li>
+                        <li>Python Programming — SoloLearn (Distinction)</li>
+                        <li>Yuva Web Development Internship</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section reveal">
+            <h2 class="section-heading"><span class="section-number">05</span> Let's talk</h2>
+            
+            <div class="contact-cta-card-box">
+                <p class="contact-invitation-text">
+                    I'm actively looking for Associate / Trainee Software Developer opportunities. If you're hiring, collaborating, or just want to chat code — my inbox is open.
+                </p>
+                <div class="contact-channels-capsule-row">
+                    <a href="mailto:chvenkatesh477@gmail.com" class="contact-pill-anchor-link">chvenkatesh477@gmail.com</a>
+                    <a href="tel:+918121860083" class="contact-pill-anchor-link">+91 8121860083</a>
+                    <a href="https://linkedin.com/in/chittiboyina-venkatesh" target="_blank" class="contact-pill-anchor-link">LinkedIn</a>
+                    <a href="https://github.com/venkatesh721" target="_blank" class="contact-pill-anchor-link">GitHub</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="base-footer-wrapper">
+        <p>&copy; 2026 Chittiboyina Venkatesh &middot; Built with care.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
